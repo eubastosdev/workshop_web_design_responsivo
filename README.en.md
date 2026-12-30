@@ -2,7 +2,7 @@
 
 # Responsive Web Design Workshop
 
-The home page of a fictional news site, used to practice responsive design: the menu and text size change with the screen width. The page is in Portuguese.
+The home page of a fictional news site, used to practice responsive design: the columns, menu and text size change with the screen width. The page is in Portuguese.
 
 The base project is by **Sérgio Lopes** (Caelum). The adaptations for different screens are my part of the exercise and live in `css/exercicios.css` and `js/menu.js`.
 
@@ -10,14 +10,11 @@ The base project is by **Sérgio Lopes** (Caelum). The adaptations for different
 
 | Width | Behavior |
 | --- | --- |
-| Up to 600 px | Side menu that slides in when you tap **Abre Menu** (Open Menu) |
-| Above 600 px | Menu in the top bar |
-| From 600 px | Larger text (18 px base) |
-| From 1000 px | Even larger text (20 px base) |
+| Up to 599 px | One column and a side menu that slides in when you tap **Abre Menu** (Open Menu) |
+| 600 to 999 px | Two columns, menu in the top bar and 18 px text |
+| From 1000 px | Three columns and 20 px text |
 
 While the side menu is open, the rest of the page is dimmed.
-
-The CSS also plans for one, two or three columns depending on the width, but a `.secao` rule at the end of `css/exercicios.css` overrides it, so the page currently always shows three columns.
 
 ## Tech stack
 
@@ -52,9 +49,6 @@ img/                   Photos, logo and icons
 
 ## Next steps
 
-- [ ] Remove the fixed width from the last `.secao` rule so the columns adapt again
-- [ ] Add the `viewport` meta tag; without it, real phones show a shrunken desktop version
-- [ ] Load `js/menu.js` only once (the call in the `<head>` raises a console error)
 - [ ] Replace the floats with CSS Grid
 
 ## Credits

@@ -1,4 +1,4 @@
-@media (max-width: 600px) {
+@media (max-width: 599px) {
     .barra-nav {
         background: #f0f0f0;
         padding: 1em;
@@ -50,7 +50,7 @@
     }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 599px) {
     .menu-ativo:after {
         content: "";
         display: block;
@@ -63,7 +63,7 @@
     }
 }
 
-@media not all and (max-width: 600px) {
+@media not all and (max-width: 599px) {
 
     .menu-abrir,
     .menu-fechar {
@@ -109,7 +109,6 @@ header {
 
 .secao {
     float: left;
-    width: 33.333%;
 }
 
 .mini {

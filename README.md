@@ -2,7 +2,7 @@
 
 # Workshop de Web Design Responsivo
 
-Página inicial de um portal de notícias fictício, usada para praticar design responsivo: o menu e o tamanho do texto mudam conforme a largura da tela.
+Página inicial de um portal de notícias fictício, usada para praticar design responsivo: as colunas, o menu e o tamanho do texto mudam conforme a largura da tela.
 
 O projeto base é de **Sérgio Lopes** (Caelum). As adaptações para telas diferentes são a minha parte do exercício e estão em `css/exercicios.css` e `js/menu.js`.
 
@@ -10,14 +10,11 @@ O projeto base é de **Sérgio Lopes** (Caelum). As adaptações para telas dife
 
 | Largura | Comportamento |
 | --- | --- |
-| Até 600 px | Menu lateral que desliza ao tocar em **Abre Menu** |
-| Acima de 600 px | Menu na barra superior |
-| A partir de 600 px | Texto maior (18 px de base) |
-| A partir de 1000 px | Texto ainda maior (20 px de base) |
+| Até 599 px | Uma coluna e menu lateral que desliza ao tocar em **Abre Menu** |
+| De 600 a 999 px | Duas colunas, menu na barra superior e texto de 18 px |
+| A partir de 1000 px | Três colunas e texto de 20 px |
 
 Com o menu lateral aberto, o restante da página fica escurecido.
-
-O CSS também prevê uma, duas ou três colunas conforme a largura, mas uma regra `.secao` no fim de `css/exercicios.css` anula esse ajuste, e hoje a página mostra sempre três colunas.
 
 ## Tecnologias
 
@@ -52,9 +49,6 @@ img/                   Fotos, logotipo e ícones
 
 ## Próximos passos
 
-- [ ] Remover a largura fixa da última regra `.secao`, para as colunas voltarem a se ajustar
-- [ ] Adicionar a meta tag `viewport`; sem ela, celulares reais mostram a versão de computador reduzida
-- [ ] Carregar `js/menu.js` uma única vez (a chamada no `<head>` gera um erro no console)
 - [ ] Trocar os `float` por CSS Grid
 
 ## Créditos
